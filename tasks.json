@@ -1,0 +1,567 @@
+{
+  "project": {
+    "name": "HRD코리아 랜딩페이지",
+    "description": "기업 대상 의무교육을 소개하고 문의를 직접 수집하여 영업 기회를 창출하는 랜딩페이지",
+    "version": "1.0.0",
+    "createdAt": "2025-01-XX",
+    "updatedAt": "2025-01-XX"
+  },
+  "tasks": [
+    {
+      "id": "phase-1-infra",
+      "title": "Phase 1: 기본 인프라 구축",
+      "description": "Next.js 프로젝트 초기 설정 및 기본 인프라 구성",
+      "status": "completed",
+      "priority": "high",
+      "phase": "Phase 1",
+      "estimatedHours": 40,
+      "subtasks": [
+        {
+          "id": "phase-1-1",
+          "title": "Next.js 프로젝트 설정",
+          "description": "Next.js 15+ App Router로 프로젝트 초기화, TypeScript 설정",
+          "status": "completed",
+          "priority": "high",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-1-2",
+          "title": "PostgreSQL 및 Prisma 설정",
+          "description": "Supabase 프로젝트 생성 또는 PostgreSQL 설정, Prisma 스키마 작성 (UUID 기반), 연결 설정",
+          "status": "completed",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "phase-1-3",
+          "title": "기본 레이아웃 및 라우팅",
+          "description": "루트 레이아웃, 랜딩페이지 라우팅 구조 설정, Vercel Analytics 기본 설정",
+          "status": "completed",
+          "priority": "high",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-1-4",
+          "title": "Tailwind CSS 및 shadcn/ui 설정",
+          "description": "Tailwind CSS 설정, shadcn/ui 초기화 및 기본 컴포넌트 설치",
+          "status": "completed",
+          "priority": "medium",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-1-5",
+          "title": "환경 변수 및 설정 파일 구성",
+          "description": ".env.example 작성, 환경 변수 관리 구조 설정, Vercel 배포 설정 파일 작성",
+          "status": "completed",
+          "priority": "medium",
+          "estimatedHours": 2
+        }
+      ],
+      "dependencies": [],
+      "tags": ["infrastructure", "setup", "phase-1"],
+      "createdAt": "2025-01-XX",
+      "updatedAt": "2025-01-XX"
+    },
+    {
+      "id": "phase-2-sections",
+      "title": "Phase 2: 섹션 시스템 개발",
+      "description": "섹션 데이터 모델, API, 기본 섹션 타입 4개 구현 및 렌더링 시스템",
+      "status": "pending",
+      "priority": "high",
+      "phase": "Phase 2",
+      "estimatedHours": 120,
+      "subtasks": [
+        {
+          "id": "phase-2-1",
+          "title": "섹션 데이터 모델 및 API",
+          "description": "Section 모델 Prisma 스키마 작성 (PostgreSQL UUID), 섹션 CRUD API 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-2-2",
+          "title": "섹션 레지스트리 시스템 구현",
+          "description": "SectionRegistry 클래스, 섹션 타입 정의 인터페이스 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "phase-2-3",
+          "title": "이미지 섹션 구현",
+          "description": "ImageSection 컴포넌트, imageSectionSchema (Zod), 설정 폼 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 12
+        },
+        {
+          "id": "phase-2-4",
+          "title": "카드 섹션 구현",
+          "description": "CardSection 컴포넌트, cardSectionSchema, 설정 폼 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 12
+        },
+        {
+          "id": "phase-2-5",
+          "title": "슬라이드 섹션 구현",
+          "description": "SliderSection 컴포넌트, sliderSectionSchema, 설정 폼 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-2-6",
+          "title": "FAQ 섹션 구현",
+          "description": "FAQSection 컴포넌트, FAQ 데이터 모델 (PostgreSQL), FAQ 관리 API 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 20
+        },
+        {
+          "id": "phase-2-7",
+          "title": "섹션 렌더링 시스템",
+          "description": "SectionRenderer 컴포넌트, SectionBase 래퍼 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "phase-2-8",
+          "title": "Q&A 관리 기능",
+          "description": "FAQ CRUD API (PostgreSQL), 카테고리 관리, 검색 기능 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-2-9",
+          "title": "헤더 및 푸터 컴포넌트 구현",
+          "description": "Header 컴포넌트 (로고, 메뉴 네비게이션, 관리자 로그인 버튼), Footer 컴포넌트, 반응형 네비게이션",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 12
+        }
+      ],
+      "dependencies": ["phase-1-infra"],
+      "tags": ["sections", "components", "phase-2"],
+      "createdAt": "2025-01-XX",
+      "updatedAt": "2025-01-XX"
+    },
+    {
+      "id": "phase-3-admin",
+      "title": "Phase 3: 관리자 페이지 개발",
+      "description": "관리자 인증 시스템 및 관리 UI 개발",
+      "status": "pending",
+      "priority": "high",
+      "phase": "Phase 3",
+      "estimatedHours": 120,
+      "subtasks": [
+        {
+          "id": "phase-3-1",
+          "title": "관리자 인증 시스템",
+          "description": "세션 관리 또는 JWT 토큰 기반 인증, 로그인 페이지 구현",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-3-2",
+          "title": "섹션 관리 UI",
+          "description": "섹션 목록, 추가/수정/삭제, 드래그 앤 드롭 순서 변경 UI",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 24
+        },
+        {
+          "id": "phase-3-3",
+          "title": "메뉴 관리 UI",
+          "description": "메뉴 목록, 추가/수정/삭제, 순서 변경 UI",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-3-4",
+          "title": "문의 관리 UI",
+          "description": "문의 목록, 상태 관리, 검색 및 필터링 UI",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 20
+        },
+        {
+          "id": "phase-3-5",
+          "title": "Q&A 관리 UI",
+          "description": "Q&A 목록, 추가/수정/삭제, 카테고리 관리, 순서 변경 UI",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 20
+        },
+        {
+          "id": "phase-3-6",
+          "title": "관리자 레이아웃 및 네비게이션",
+          "description": "관리자 레이아웃, 사이드바 네비게이션, 헤더 구현",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 12
+        },
+        {
+          "id": "phase-3-7",
+          "title": "실시간 미리보기 기능",
+          "description": "관리자가 변경사항을 실시간으로 미리보기할 수 있는 기능",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 12
+        }
+      ],
+      "dependencies": ["phase-2-sections"],
+      "tags": ["admin", "ui", "phase-3"],
+      "createdAt": "2025-01-XX",
+      "updatedAt": "2025-01-XX"
+    },
+    {
+      "id": "phase-4-inquiry",
+      "title": "Phase 4: 문의 폼 및 통합",
+      "description": "문의 폼 구현, API 연동, Vercel Analytics 통합",
+      "status": "pending",
+      "priority": "high",
+      "phase": "Phase 4",
+      "estimatedHours": 40,
+      "subtasks": [
+        {
+          "id": "phase-4-1",
+          "title": "문의 폼 구현",
+          "description": "InquiryForm 컴포넌트, 입력 검증 (Zod), 제출 처리",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "phase-4-2",
+          "title": "문의 API 연동",
+          "description": "문의 제출 API (PostgreSQL 저장), 에러 처리, 성공 메시지 표시",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-4-3",
+          "title": "Vercel Web Analytics 설치 및 설정",
+          "description": "@vercel/analytics 패키지 설치, 루트 레이아웃에 Analytics 컴포넌트 추가",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 2
+        },
+        {
+          "id": "phase-4-4",
+          "title": "기본 페이지뷰 추적 설정",
+          "description": "자동 페이지뷰 추적 활성화 및 확인",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 2
+        },
+        {
+          "id": "phase-4-5",
+          "title": "커스텀 이벤트 트래킹 구현",
+          "description": "이벤트 추적 유틸리티 함수 작성, 이벤트 타입 정의",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-4-6",
+          "title": "문의 폼 제출 이벤트 추적",
+          "description": "문의 폼 제출 시 inquiry_submit 이벤트 트리거",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 2
+        },
+        {
+          "id": "phase-4-7",
+          "title": "섹션별 조회 이벤트 추적",
+          "description": "각 섹션 컴포넌트에 section_view 이벤트 추적 추가",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-4-8",
+          "title": "메뉴 클릭 이벤트 추적",
+          "description": "메뉴 클릭 시 menu_click 이벤트 추적 추가",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 2
+        },
+        {
+          "id": "phase-4-9",
+          "title": "알림 시스템 (선택)",
+          "description": "문의 제출 시 이메일 알림 기능 (선택사항)",
+          "status": "pending",
+          "priority": "low",
+          "estimatedHours": 8
+        }
+      ],
+      "dependencies": ["phase-2-sections"],
+      "tags": ["inquiry", "analytics", "phase-4"],
+      "createdAt": "2025-01-XX",
+      "updatedAt": "2025-01-XX"
+    },
+    {
+      "id": "phase-5-deploy",
+      "title": "Phase 5: 테스트 및 배포",
+      "description": "통합 테스트, 성능 최적화, Vercel 배포",
+      "status": "pending",
+      "priority": "high",
+      "phase": "Phase 5",
+      "estimatedHours": 80,
+      "subtasks": [
+        {
+          "id": "phase-5-1",
+          "title": "통합 테스트",
+          "description": "주요 기능 통합 테스트, E2E 테스트 작성",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-5-2",
+          "title": "캐싱 전략 구현",
+          "description": "ISR 설정, API 캐싱, 이미지 최적화",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "phase-5-3",
+          "title": "PostgreSQL 인덱싱 최적화",
+          "description": "Prisma 스키마 인덱스 추가, 쿼리 성능 최적화, Connection Pooling 설정",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-5-4",
+          "title": "이미지 최적화 및 CDN 설정",
+          "description": "Next.js Image 컴포넌트 설정, 이미지 포맷 최적화 (WebP, AVIF)",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-5-5",
+          "title": "부하 테스트 - 동접 100명 시나리오",
+          "description": "k6 또는 Artillery로 동접 100명 부하 테스트 수행",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "phase-5-6",
+          "title": "성능 병목 지점 파악 및 개선",
+          "description": "부하 테스트 결과 분석, 성능 병목 지점 개선",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "phase-5-7",
+          "title": "스트레스 테스트 (동접 200명 이상)",
+          "description": "최대 처리 능력 확인을 위한 스트레스 테스트",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-5-8",
+          "title": "Vercel 배포 설정",
+          "description": "Vercel 프로젝트 생성, 환경 변수 설정 (Supabase Connection Pooling URL), 배포 파이프라인 구성",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-5-9",
+          "title": "Vercel Analytics 설정",
+          "description": "Vercel Analytics 대시보드 확인, 이벤트 추적 검증",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 2
+        },
+        {
+          "id": "phase-5-10",
+          "title": "Supabase Monitoring 설정",
+          "description": "Supabase 모니터링 대시보드 확인, 쿼리 성능 모니터링, 연결 풀 모니터링, 알림 설정",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 2
+        },
+        {
+          "id": "phase-5-11",
+          "title": "에러 추적 도구 설정",
+          "description": "Sentry 또는 Vercel Logs 설정, 에러 알림 구성",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-5-12",
+          "title": "알림 시스템 구축",
+          "description": "성능 저하, 에러 발생 시 알림 시스템 구축",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 4
+        },
+        {
+          "id": "phase-5-13",
+          "title": "SEO 최적화",
+          "description": "메타 태그, Open Graph, 구조화된 데이터 (JSON-LD), 사이트맵 및 robots.txt",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 8
+        }
+      ],
+      "dependencies": ["phase-3-admin", "phase-4-inquiry"],
+      "tags": ["testing", "deployment", "optimization", "phase-5"],
+      "createdAt": "2025-01-XX",
+      "updatedAt": "2025-01-XX"
+    },
+    {
+      "id": "phase-6-review",
+      "title": "Phase 6: 교육생 후기 기능 개발",
+      "description": "교육생 후기 데이터 모델, API, 컴포넌트 및 관리자 승인 시스템",
+      "status": "pending",
+      "priority": "low",
+      "phase": "Phase 6",
+      "estimatedHours": 80,
+      "subtasks": [
+        {
+          "id": "phase-6-1",
+          "title": "교육생 후기 데이터 모델 및 API",
+          "description": "Review 모델 Prisma 스키마 작성 (PostgreSQL UUID), 후기 CRUD API 구현",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 12
+        },
+        {
+          "id": "phase-6-2",
+          "title": "후기 작성 폼 구현",
+          "description": "후기 작성 폼 컴포넌트, 별점 시스템, 검증 로직",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 12
+        },
+        {
+          "id": "phase-6-3",
+          "title": "후기 섹션 컴포넌트 개발",
+          "description": "ReviewSection 컴포넌트, 후기 목록 표시, 필터링 및 정렬",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-6-4",
+          "title": "관리자 후기 승인 시스템",
+          "description": "후기 승인/거부 UI, 상태 관리, 공개/비공개 설정",
+          "status": "pending",
+          "priority": "medium",
+          "estimatedHours": 16
+        },
+        {
+          "id": "phase-6-5",
+          "title": "후기 통계 및 분석 기능",
+          "description": "후기 통계 대시보드, 평균 별점, 후기 수 등",
+          "status": "pending",
+          "priority": "low",
+          "estimatedHours": 12
+        }
+      ],
+      "dependencies": ["phase-5-deploy"],
+      "tags": ["review", "feature", "phase-6", "future"],
+      "createdAt": "2025-01-XX",
+      "updatedAt": "2025-01-XX"
+    },
+    {
+      "id": "task-security",
+      "title": "보안 기능 구현",
+      "description": "API Route 보안, Rate Limiting, 입력값 검증",
+      "status": "pending",
+      "priority": "high",
+      "phase": "Phase 3",
+      "estimatedHours": 16,
+      "subtasks": [
+        {
+          "id": "task-security-1",
+          "title": "관리자 인증 미들웨어",
+          "description": "API Route 보안 미들웨어, 세션 검증",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 8
+        },
+        {
+          "id": "task-security-2",
+          "title": "Rate Limiting 구현",
+          "description": "IP 기반 Rate Limiting, 문의 폼 제출 제한",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 4
+        },
+        {
+          "id": "task-security-3",
+          "title": "입력값 검증 및 Sanitization",
+          "description": "Zod 스키마 검증, XSS 방지, SQL Injection 방지 (Prisma ORM 활용)",
+          "status": "pending",
+          "priority": "high",
+          "estimatedHours": 4
+        }
+      ],
+      "dependencies": ["phase-3-admin"],
+      "tags": ["security", "validation"],
+      "createdAt": "2025-01-XX",
+      "updatedAt": "2025-01-XX"
+    }
+  ],
+  "metadata": {
+    "totalTasks": 7,
+    "totalSubtasks": 70,
+    "estimatedTotalHours": 536,
+    "phases": [
+      {
+        "id": "Phase 1",
+        "name": "기본 인프라 구축",
+        "estimatedHours": 40,
+        "status": "completed"
+      },
+      {
+        "id": "Phase 2",
+        "name": "섹션 시스템 개발",
+        "estimatedHours": 132,
+        "status": "pending"
+      },
+      {
+        "id": "Phase 3",
+        "name": "관리자 페이지 개발",
+        "estimatedHours": 136,
+        "status": "pending"
+      },
+      {
+        "id": "Phase 4",
+        "name": "문의 폼 및 통합",
+        "estimatedHours": 40,
+        "status": "pending"
+      },
+      {
+        "id": "Phase 5",
+        "name": "테스트 및 배포",
+        "estimatedHours": 88,
+        "status": "pending"
+      },
+      {
+        "id": "Phase 6",
+        "name": "교육생 후기 기능 개발",
+        "estimatedHours": 80,
+        "status": "pending"
+      }
+    ]
+  }
+}
